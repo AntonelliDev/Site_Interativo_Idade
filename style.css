@@ -1,0 +1,31 @@
+body {
+    background-color: #1b263b;
+    color: #f7f7f7;
+    font-family: "Geist", sans-serif;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+section {
+    width: 500px;
+    background-color: #f7f7f7;
+    color: black;
+    margin: auto;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 5px 5px 10px #151e30b9;
+}
+
+img {
+    display: block;
+    margin: auto;
+    padding: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+}
